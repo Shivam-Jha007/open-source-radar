@@ -54,6 +54,6 @@
 - [ ] লিংকসহ আমার merged contribution-এর একটি তালিকা আছে।
 - [ ] আমি জানি কোন কোন mentorship বা paid programme-এ আবেদন করতে পারি।
 
-[Guide index](../README.md)-এ ফিরে যান · পরবর্তী issue খুঁজুন [issue index](../../issues/README.md)-এ।
+[গাইড সূচিপত্রে](README.md) ফিরে যান · পরবর্তী issue খুঁজুন [issue index](../../issues/README.md)-এ।
 
-পরের অধ্যায়: [Codebase পড়া](../10-reading-a-codebase.md)
+পরের অধ্যায়: [Codebase পড়া](10-reading-a-codebase.md)
